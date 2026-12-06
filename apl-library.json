@@ -1,0 +1,20 @@
+{
+  "name": "launchdarkly_server_sdk_ai",
+  "package": "launchdarkly-server-sdk-ai",
+  "version": "1.0.0",
+  "title": "مكتبة launchdarkly_server_sdk_ai — مكتبة ldai للغة APL للغة APL",
+  "description": "مكتبة ldai للغة APL. كلمات عربية للغة APL تلف حزمة ldai.",
+  "entry": "launchdarkly_server_sdk_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "launchdarkly-server-sdk-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "launchdarkly_server_sdk_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-launchdarkly_server_sdk_ai"
+}
