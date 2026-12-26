@@ -8,7 +8,8 @@
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "launchdarkly-server-sdk-ai"
+    "launchdarkly-server-sdk-ai",
+    "typing_extensions"
   ],
   "libraries": [],
   "keywords": [
